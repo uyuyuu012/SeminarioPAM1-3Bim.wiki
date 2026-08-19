@@ -2,7 +2,7 @@ Alexsandro Damasceno dos Santos
 
 Alvaro Andrade Santos 
 
-## Felipe Mendes Reinoso 
+Felipe Mendes Reinoso 
 
 Guilherme Passos Torres Tamashiro Seiki 
 
